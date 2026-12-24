@@ -26,3 +26,20 @@ Audited on `2026-12-24` against workspace `c:\Users\hp\Desktop\mobileapp\mobile-
 5. **Flutter project not yet scaffolded** — `Source-Code/` currently contains only `README.md` (no `pubspec.yaml` or `lib/`).
 6. **Flutter update notice** — `flutter --version` reports an optional newer version is available (`flutter upgrade`).
 7. **Uncommitted template edit outside this repo** — `Common-Template/PROMPT.md` has uncommitted edits for `Tevora` (mentions `localhost:8000`, whereas `PROMPT.md`'s screenshot command specifies `--web-port=8080`); those edits are not copied into `mobile-app/PROMPT.md`.
+
+## Tevora Milestone Summary (Step 2)
+
+Summary of [`IMPLEMENTATION_PLAN.md`](IMPLEMENTATION_PLAN.md) — **no application code written yet**; awaiting approval before starting Step 3.
+
+| Milestone | What It Delivers | Screenshot Produced | How It Is Verified |
+|---|---|---|---|
+| **M1 — Shell, Theme & Seeded Store** | `app_theme.dart` (Material 3 light/dark themes), immutable models with `toJson`/`fromJson`, `LocalStorageService` (`shared_preferences`) + `SeedData`, `TevoraStore`, 4-tab `NavigationBar` shell (`Home`, `Teams`, `Plan`, `Resources`), and `HomeScreen` dashboard summary cards | `assets/screenshots/01-home-shell.png` | `flutter analyze` (0 errors), model JSON round-trip tests, shell navigation widget test, Chrome reload smoke check |
+| **M2 — Teams Directory & CRUD** | `TeamsScreen` with search + sport filter chips, `TeamCard`, and `TeamFormScreen` to create, edit, and delete neighbourhood sports teams offline | `assets/screenshots/02-teams-directory.png` | `flutter analyze` (0 errors), team CRUD & filter unit tests, create-team widget test, Chrome persistence check |
+| **M3 — Team Detail & Roster** | `TeamDetailScreen` with venue/schedule details, copyable organizer contact, add/edit/remove `TeamMember` roster entries, and linked community needs preview | `assets/screenshots/03-team-detail.png` | `flutter analyze` (0 errors), roster persistence tests, detail screen widget test, Chrome smoke check |
+| **M4 — Interactive Plan & Checklists** | `PlanScreen` and `PlanDetailScreen` with interactive step toggling, progress bars, add/edit/reorder/delete steps, and **Duplicate Template** for reusable personal reference plans | `assets/screenshots/04-plan-checklists.png` | `flutter analyze` (0 errors), step-toggle & template duplication tests, checklist widget test, Chrome smoke check |
+| **M5 — Community Needs & Resources** | Segmented `ResourcesScreen` for `CommunityNeed` follow-ups (priority, status, due date, linked team) and pinned/searchable `ResourceItem` cards with `NeedFormSheet` and `ResourceFormSheet` | `assets/screenshots/05-resources-needs.png` | `flutter analyze` (0 errors), status transition & filter tests, bottom-sheet form submission widget test, Chrome smoke check |
+| **M6 — Personal Reference Backup & Dark Mode Polish** | `SettingsScreen` (persisted `System` / `Light` / `Dark` theme toggle, validated JSON export/import backup with confirmation dialog, reset sample data), empty states, copy-to-clipboard feedback, and dark-mode polish | `assets/screenshots/06-settings-dark-mode.png` | `flutter analyze` (0 errors), export/import round-trip tests, theme switch test, Chrome light/dark visual check |
+
+### Per-Milestone Workflow & Release Verification
+- **Every milestone (M1–M6):** Run `flutter analyze` (0 errors) and `flutter test` (all passing), preview in Chrome, capture `assets/screenshots/NN-short-name.png`, then commit via the 2-commit changelog workflow (`primary commit` + `docs(changelog): record progression for <hash>`) and push to `origin`.
+- **Final release (Step 5):** Re-run `flutter analyze` and `flutter test`, build `apk/tevora-1.0.0.apk` and `apk/tevora-1.0.0.aab`, report file sizes (without committing large binaries).
