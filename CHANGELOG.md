@@ -4,6 +4,24 @@ All notable commit-by-commit progressions for this project are documented in thi
 
 ---
 
+## [2af55bc] - 2026-12-24 15:03:34 IST
+
+- **Progression**: `e8ded44` --> `58d98b3` --> `2af55bc`
+- **Old Commit Hash**: `e8ded44` (changelog commit: `58d98b3`)
+- **New Commit Hash**: `2af55bc`
+- **Timestamp (IST)**: `2026-12-24 15:03:34 IST`
+- **Commit Message**: `docs(readme): add Working Flow and Technical Working Flow for Tevora`
+
+### Progression Summary
+Rewrote the top of README.md for Tevora with a Mermaid Working Flow diagram and step-by-step user journey across all 4 tabs and Settings.
+Added a Technical Working Flow section covering the layered architecture, ChangeNotifier state updates, shared_preferences persistence, JSON backup/restore, build commands, and Git progression workflow.
+Linked the release APK (apk/tevora-1.0.0.apk, 49.68 MB) and updated the milestone summary to reflect completion.
+
+### Keylogger Report
+Newest log file setup/keylogger/Windows/logs/2026-12-24__14-18-53.log (138 bytes) was unchanged; raw keystroke contents were not parsed.
+
+---
+
 ## [e8ded44] - 2026-12-24 15:03:05 IST
 
 - **Progression**: `3cdc2ae` --> `dd98b54` --> `e8ded44`
