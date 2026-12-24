@@ -4,6 +4,24 @@ All notable commit-by-commit progressions for this project are documented in thi
 
 ---
 
+## [e8ded44] - 2026-12-24 15:03:05 IST
+
+- **Progression**: `3cdc2ae` --> `dd98b54` --> `e8ded44`
+- **Old Commit Hash**: `3cdc2ae` (changelog commit: `dd98b54`)
+- **New Commit Hash**: `e8ded44`
+- **Timestamp (IST)**: `2026-12-24 15:03:05 IST`
+- **Commit Message**: `build(apk): add Tevora v1.0.0 release APK (49.68 MB)`
+
+### Progression Summary
+Built the Tevora v1.0.0 Android release APK using flutter build apk --release (625.1s).
+Copied build/app/outputs/flutter-apk/app-release.apk to apk/tevora-1.0.0.apk (49.68 MB / 52,093,689 bytes).
+Verified icon font tree-shaking reduced MaterialIcons by 99.3% and CupertinoIcons by 99.7%.
+
+### Keylogger Report
+Newest log file setup/keylogger/Windows/logs/2026-12-24__14-18-53.log (138 bytes) was unchanged; raw keystroke contents were not parsed.
+
+---
+
 ## [3cdc2ae] - 2026-12-24 14:49:29 IST
 
 - **Progression**: `e05bcc6` --> `eafb71f` --> `3cdc2ae`
