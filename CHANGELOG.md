@@ -4,6 +4,26 @@ All notable commit-by-commit progressions for this project are documented in thi
 
 ---
 
+## [f0e389d] - 2026-12-24 13:00:30 IST
+
+- **Progression**: `a4fd627` --> `f0e389d`
+- **Old Commit Hash**: `a4fd627`
+- **New Commit Hash**: `f0e389d`
+- **Timestamp (IST)**: `2026-12-24 13:00:30 IST`
+- **Commit Message**: `docs(audit): add step 1 tooling PASS/MISSING table to README`
+
+### Progression Summary
+Added the Step 1 environment and tooling PASS/MISSING audit table to README.md.
+Covered Flutter, Git, Python, ADB, Android tooling (via flutter doctor -v), Chrome, Visual Studio, and OpenCode configuration.
+Plainly listed unavailable or misconfigured items including missing OpenCode CLI/global config, missing Visual Studio C++ workload, no attached Android device/emulator, and the minor PATH JDK mismatch.
+
+### Keylogger Report
+Newest file setup/keylogger/Windows/logs/2026-12-24__12-54-17.log is 0 bytes (empty), so no keystroke activity was recorded for this session.
+An earlier log, setup/keylogger/Windows/logs/2026-12-24__12-36-54.log (86 bytes), exists from an earlier timestamp and was not parsed.
+This README update was produced directly from real Step 1 audit and flutter doctor -v command outputs.
+
+---
+
 ## [a2b4a70] - 2026-12-10 23:51:22 IST
 
 - **Progression**: `a46535e` --> `57bde24` --> `a2b4a70`
