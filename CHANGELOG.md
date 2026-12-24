@@ -4,6 +4,26 @@ All notable commit-by-commit progressions for this project are documented in thi
 
 ---
 
+## [97c56cd] - 2026-12-24 14:29:59 IST
+
+- **Progression**: `4c1caec` --> `d6ae260` --> `97c56cd`
+- **Old Commit Hash**: `4c1caec` (changelog commit: `d6ae260`)
+- **New Commit Hash**: `97c56cd`
+- **Timestamp (IST)**: `2026-12-24 14:29:59 IST`
+- **Commit Message**: `docs(readme): add M1-M6 milestone summary table for Tevora`
+
+### Progression Summary
+Added a concise Tevora Milestone Summary table (M1-M6) to README.md based on IMPLEMENTATION_PLAN.md.
+Detailed what each milestone delivers, the screenshot it produces (01-06), and how it is verified (flutter analyze, flutter test, and Chrome smoke checks).
+Confirmed no application code has been written yet while awaiting user approval for Step 3.
+
+### Keylogger Report
+Newest log file setup/keylogger/Windows/logs/2026-12-24__14-18-53.log (138 bytes) was not modified since the previous checkpoint; raw keystroke contents were not parsed.
+This commit updates only README.md with documentation summarizing IMPLEMENTATION_PLAN.md.
+Source-Code/ remains untouched with no app code created.
+
+---
+
 ## [4c1caec] - 2026-12-24 14:25:57 IST
 
 - **Progression**: `f0e389d` --> `0a780a5` --> `4c1caec`
