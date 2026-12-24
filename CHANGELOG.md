@@ -4,6 +4,25 @@ All notable commit-by-commit progressions for this project are documented in thi
 
 ---
 
+## [e05bcc6] - 2026-12-24 14:49:21 IST
+
+- **Progression**: `2c6e755` --> `df475e5` --> `e05bcc6`
+- **Old Commit Hash**: `2c6e755` (changelog commit: `df475e5`)
+- **New Commit Hash**: `e05bcc6`
+- **Timestamp (IST)**: `2026-12-24 14:49:21 IST`
+- **Commit Message**: `feat(ui): add Needs/Resources sheets, Settings JSON backup, and app shell`
+
+### Progression Summary
+Implemented segmented ResourcesScreen combining community follow-ups and pinned/searchable resource cards with modal bottom-sheet forms.
+Added SettingsScreen with System/Light/Dark theme switcher, validated JSON export/import backup, and reset sample data.
+Wired TevoraApp, 4-tab TevoraShell (with unique FAB heroTags), and main.dart SharedPreferences bootstrap.
+
+### Keylogger Report
+Newest log file setup/keylogger/Windows/logs/2026-12-24__14-18-53.log (138 bytes) was unchanged; raw keystroke contents were not parsed.
+Files were committed in logical feature pushes after flutter analyze and flutter test verification.
+
+---
+
 ## [2c6e755] - 2026-12-24 14:49:14 IST
 
 - **Progression**: `cab161e` --> `692f697` --> `2c6e755`
