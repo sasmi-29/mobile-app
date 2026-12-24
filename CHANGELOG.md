@@ -4,6 +4,25 @@ All notable commit-by-commit progressions for this project are documented in thi
 
 ---
 
+## [0f81e92] - 2026-12-24 14:48:20 IST
+
+- **Progression**: `792d73c` --> `d9fb59f` --> `0f81e92`
+- **Old Commit Hash**: `792d73c` (changelog commit: `d9fb59f`)
+- **New Commit Hash**: `0f81e92`
+- **Timestamp (IST)**: `2026-12-24 14:48:20 IST`
+- **Commit Message**: `feat(core): add Material 3 light/dark theme, constants, and helpers`
+
+### Progression Summary
+Added AppConstants with storage keys, sports list, member roles, and plan categories.
+Implemented Material 3 light and dark ThemeData in AppTheme using the #0F766E emerald-teal seed and amber accent.
+Added IdGenerator and SimpleDateFormat helper utilities.
+
+### Keylogger Report
+Newest log file setup/keylogger/Windows/logs/2026-12-24__14-18-53.log (138 bytes) was unchanged; raw keystroke contents were not parsed.
+Files were committed in logical feature pushes after flutter analyze and flutter test verification.
+
+---
+
 ## [792d73c] - 2026-12-24 14:48:12 IST
 
 - **Progression**: `97c56cd` --> `d1d77b6` --> `792d73c`
